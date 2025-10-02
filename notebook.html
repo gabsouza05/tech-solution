@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notebook Dell Inspiron</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Notebook Dell Inspiron</h1>
+    </header>
+
+    <main class="container">
+        <section class="sobre-notebook">
+            <img src="notbook.png" width="400" height="300" alt="Foto do Notebook" class="foto-perfil">
+            
+            <div class="sobre-informacoes">
+                <p>
+                   O Dell Inspiron é uma linha de notebooks voltada para uso diário, estudo e trabalho.
+                Oferece bom custo-benefício, com processadores Intel ou AMD, memória expansível, SSD rápido e telas de 14″ a 16″ em Full HD.
+                É confiável, versátil e indicado para quem precisa de desempenho equilibrado sem pagar caro por modelos premium.
+                </p>
+                
+                <p class="preco">Preço: R$ 3.800,00</p>
+                
+                <fieldset>
+                    <legend>Cor</legend>
+                    <input type="radio" id="black" name="color" value="preto">
+                    <label for="black">Preto</label>
+                    <input type="radio" id="white" name="color" value="branco">
+                    <label for="white">Branco</label>
+                </fieldset>
+                
+                <button class="btn-comprar" onclick="comprar()">Comprar</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function comprar() {
+            alert("Produto adicionado ao carrinho!");
+        }
+    </script>
+</body>
+</html>

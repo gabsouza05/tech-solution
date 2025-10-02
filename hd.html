@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD Extremo 1TB Seagatex</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>HD Extremo 1TB Seagatex</h1>
+    </header>
+
+    <main class="container">
+        <section class="sobre-hd">
+            <img src="hd.png" width="400" height="300" alt="Foto do hd" class="foto-perfil">
+            
+            <div class="sobre-informacoes">
+                <p>O HD Extremo 1TB Seagate oferece armazenamento seguro, rápido e confiável para seus arquivos.
+                Com 1 terabyte de capacidade, é ideal para guardar fotos, vídeos, documentos e jogos com praticidade.
+                Compacto, resistente e de fácil instalação, garante desempenho estável e a qualidade reconhecida da Seagate.</p>
+                                <p class="preco">Preço:R$ 399,90</p>
+                
+                <fieldset>
+                    <legend>Cor</legend>
+                    <input type="radio" id="black" name="color" value="preto">
+                    <label for="black">Preto</label>
+                    <input type="radio" id="white" name="color" value="branco">
+                    <label for="white">Branco</label>
+                </fieldset>
+                
+                <button class="btn-comprar" onclick="comprar()">Comprar</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function comprar() {
+            alert("Produto adicionado ao carrinho!");
+        }
+    </script>
+</body>
+</html>

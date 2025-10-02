@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor LG</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Monitor LG</h1>
+    </header>
+
+    <main class="container">
+        <section class="sobre-monitor">
+            <img src="monitor.png" width="400" height="300" alt="Foto do monitor" class="foto-perfil">
+            
+            <div class="sobre-informacoes">
+                <p>Seja em escritórios, estúdios ou home offices, os monitores LG oferecem confiabilidade, desempenho e estética que elevam qualquer espaço profissional.</p>
+                
+                <p>8 GB de memória RAM, armazenamento suficiente em disco rígido de estado sólido (SSD) e placa gráfica dedicada para tarefas gráficas.</p>
+                
+                <p class="preco">Preço: R$ 890,00</p>
+                
+                <fieldset>
+                    <legend>Cor</legend>
+                    <input type="radio" id="black" name="color" value="preto">
+                    <label for="black">Preto</label>
+                    <input type="radio" id="white" name="color" value="branco">
+                    <label for="white">Branco</label>
+                </fieldset>
+                
+                <button class="btn-comprar" onclick="comprar()">Comprar</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function comprar() {
+            alert("Produto adicionado ao carrinho!");
+        }
+    </script>
+</body>
+</html>

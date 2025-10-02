@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teclado Mecânico Hyperx</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Teclado Mecânico Hyperx</h1>
+    </header>
+
+    <main class="container">
+        <section class="sobre-teclado">
+            <img src="teclado.png" width="400" height="300" alt="Foto do teclado" class="foto-perfil">
+            
+            <div class="sobre-informacoes">
+                <p>Teclado Mecânico HyperX combina desempenho, resistência e conforto para jogadores e profissionais exigentes.
+                Equipado com switches mecânicos de alta durabilidade, iluminação RGB personalizável e design em alumínio, oferece toque preciso, resposta rápida e estilo marcante.
+                É a escolha ideal para quem busca qualidade e confiabilidade em cada partida ou tarefa do dia a dia.</p>
+                                <p class="preco">Preço:R$ 490,90</p>
+                
+                <fieldset>
+                    <legend>Cor</legend>
+                    <input type="radio" id="black" name="color" value="preto">
+                    <label for="black">Preto</label>
+                    <input type="radio" id="white" name="color" value="branco">
+                    <label for="white">Branco</label>
+                </fieldset>
+                
+                <button class="btn-comprar" onclick="comprar()">Comprar</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function comprar() {
+            alert("Produto adicionado ao carrinho!");
+        }
+    </script>
+</body>
+</html>
